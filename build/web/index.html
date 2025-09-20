@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href="estilos/style.css" rel="stylesheet">
+        <title>Mad_Skive</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <!-- Parte de Cima(LOGO) -->
+        <div id="LOGO">
+            <img src="imagens/logo(projeto).png" alt="logo do site" width="500" id="marca">
+            <form action="ControleProduto" method="post">
+                <input type="text" name="campoTexto" placeholder="Digite o ID, só dá pra ver o detalhe da camisa quando ela estiver no carrinho." id="caixaTexto">
+                <br>
+                <input type="submit" name="op" value="DETALHES DO PRODUTO" id="detalhesproduto">
+            </form>
+
+            <!-- Parte do Carrinho -->
+        <form action="ControleProduto" method="post">
+            <input type="hidden" name="op" value="VerCarrinho">
+            <button type="submit" id="carrinho">
+                <img src="imagens/carrinho.png" alt="Carrinho">
+            </button>
+            <label id="txtCarrinho">CARRINHO</label>
+        </form>
+
+            <!-- Imagem de Publicidade -->
+        </div>
+        <div>
+            <img src="imagens/img.png" alt="logo do site" width="500" id="publi">
+        </div>
+        
+        <!-- Parte das camisas de times -->
+        <div id="txtClubPaulista">
+            <label><strong>Clubes Paulistas</strong></label>
+        </div>
+        <div id="blocoSPFC">
+            <form action="ControleProduto" method="post">
+                <input type="hidden" name="op" value="Adicionar">
+                <input type="hidden" name="txtdescricao" value="São Paulo FC">
+                <input type="hidden" name="txtpreco" value="169.90">
+                <input type="hidden" name="txttamanhos" value="P, M, G">
+                <input type="hidden" name="txtestoque" value="50">
+                <input type="hidden" name="txtmaterial" value="Poliéster">
+                <input type="hidden" name="txtano" value="2025">
+                <input type="hidden" name="txtcategoria" value="Masculina">
+                <input type="hidden" name="txtdescdetalhada" value="Camisa oficial do São Paulo 2025, tecido leve e confortável.">
+                <input type="hidden" name="txtnumero" value="Sem Numero">
+                <input type="hidden" name="txtnome" value="Sem Nome">
+
+                <div class="produto" id="camisaSPFC">
+                    <img src="imagens/spfc.png" alt="São Paulo FC">
+                    <h3>São Paulo FC</h3>
+                    <p>R$ 169,90</p>
+                    <label for="tamanhos">Tamanho:</label>
+                    <select name="tamanhos" id="tamanhos">
+                    <option value="P">P</option>
+                    <option value="M">M</option>
+                    <option value="G">G</option>
+                    <option value="GG">GG</option>
+                    </select>
+                    <br>
+                    <button type="submit" id="button">ADICIONAR</button>
+                </div>
+                </form>
+            
+            <!-- Camisa Santos -->
+            <form action="ControleProduto" method="post">
+                <input type="hidden" name="op" value="Adicionar">
+                <input type="hidden" name="txtdescricao" value="Santos">
+                <input type="hidden" name="txtpreco" value="169.90">
+                <input type="hidden" name="txttamanhos" value="P, M, G">
+                <input type="hidden" name="txtestoque" value="50">
+                <input type="hidden" name="txtmaterial" value="Poliéster">
+                <input type="hidden" name="txtano" value="2025">
+                <input type="hidden" name="txtcategoria" value="Masculina">
+                <input type="hidden" name="txtdescdetalhada" value="Camisa oficial do Santos 2024/2025, com tecnologia de alta performance e design moderno.">
+                <input type="hidden" name="txtnumero" value="Sem Numero">
+                <input type="hidden" name="txtnome" value="Sem Nome">
+
+                <div class="produto" id="camisaSantos">
+                    <img src="imagens/Santos.png" alt="Santos">
+                    <h3>Santos</h3>
+                    <p>R$ 169,90</p>
+                    <label for="tamSantos">Tamanho:</label>
+                    <select name="tamanhos" id="tamanhos">
+                    <option value="P">P</option>
+                    <option value="M">M</option>
+                    <option value="G">G</option>
+                    <option value="GG">GG</option>
+                    </select>
+                    <br>
+                    <button type="submit" id="button">ADICIONAR</button>
+                </div>
+            </form>
+
+            <!-- Camisa Corinthians -->
+            <form action="ControleProduto" method="post">
+                <input type="hidden" name="op" value="Adicionar">
+                <input type="hidden" name="txtdescricao" value="Corinthians">
+                <input type="hidden" name="txtpreco" value="169.90">
+                <input type="hidden" name="txttamanhos" value="P, M, G">
+                <input type="hidden" name="txtestoque" value="50">
+                <input type="hidden" name="txtmaterial" value="Poliéster">
+                <input type="hidden" name="txtano" value="2025">
+                <input type="hidden" name="txtcategoria" value="Masculina">
+                <input type="hidden" name="txtdescdetalhada" value="A nova camisa do Corinthians 2025 une tecnologia avançada e estilo arrojado para quem vive o futebol dentro e fora de campo.">
+                <input type="hidden" name="txtnumero" value="Sem Numero">
+                <input type="hidden" name="txtnome" value="Sem Nome">
+
+                <div class="produto" id="camisaCorinthians">
+                    <img src="imagens/Corinthians.png" alt="Corinthians">
+                    <h3>Corinthians</h3>
+                    <p>R$ 169,90</p>
+                    <label for="tamanhos">Tamanho:</label>
+                    <select name="tamanhos" id="tamanhos">
+                    <option value="P">P</option>
+                    <option value="M">M</option>
+                    <option value="G">G</option>
+                    <option value="GG">GG</option>
+                    </select>
+                    <br>
+                    <button type="submit" id="button">ADICIONAR</button>
+                </div>
+            </form>
+            
+            <!-- Camisa Palmeiras -->
+            <form action="ControleProduto" method="post">
+                <input type="hidden" name="op" value="Adicionar">
+                <input type="hidden" name="txtdescricao" value="Palmeiras">
+                <input type="hidden" name="txtpreco" value="169.90">
+                <input type="hidden" name="txttamanhos" value="P, M, G">
+                <input type="hidden" name="txtestoque" value="50">
+                <input type="hidden" name="txtmaterial" value="Poliéster">
+                <input type="hidden" name="txtano" value="2025">
+                <input type="hidden" name="txtcategoria" value="Masculina">
+                <input type="hidden" name="txtdescdetalhada" value="A camisa do Palmeiras para 2025 combina inovação de ponta com um design moderno, pensada para quem respira futebol em todos os momentos.">
+                <input type="hidden" name="txtnumero" value="Sem Numero">
+                <input type="hidden" name="txtnome" value="Sem Nome">
+
+                <div class="produto" id="camisaPalmeiras">
+                    <img src="imagens/Palmeiras(1).png" alt="Palmeiras">
+                    <h3>Palmeiras</h3>
+                    <p>R$ 169,90</p>
+                    <label for="tamanhos">Tamanho:</label>
+                    <select name="tamanhos" id="tamanhos">
+                    <option value="P">P</option>
+                    <option value="M">M</option>
+                    <option value="G">G</option>
+                    <option value="GG">GG</option>
+                    </select>
+                    <br>
+                    <button type="submit" id="button">ADICIONAR</button>
+                </div>
+            </form>
+        </div>
+        <div id="txtClubesEuropeus">
+            <label><strong>Clubes Europeus</strong></label>
+        </div>
+            <div id="blocoRealMadrid">
+            <form action="ControleProduto" method="post">
+                <input type="hidden" name="op" value="Adicionar">
+                <input type="hidden" name="txtdescricao" value="RealMadrid">
+                <input type="hidden" name="txtpreco" value="169.90">
+                <input type="hidden" name="txttamanhos" value="P, M, G">
+                <input type="hidden" name="txtestoque" value="50">
+                <input type="hidden" name="txtmaterial" value="Poliéster">
+                <input type="hidden" name="txtano" value="2025">
+                <input type="hidden" name="txtcategoria" value="Masculina">
+                <input type="hidden" name="txtdescdetalhada" value="Camisa oficial do Real Madrid 2024/2025, com tecnologia de alta performance e design moderno.">
+                <input type="hidden" name="txtnumero" value="Sem Numero">
+                <input type="hidden" name="txtnome" value="Sem Nome">
+
+                <div class="produto" id="camisaRealMadrid">
+                    <img src="imagens/realmadrid.png" alt="RealMadrid">
+                    <h3>RealMadrid</h3>
+                    <p>R$ 169,90</p>
+                    <label for="tamSantos">Tamanho:</label>
+                    <select name="tamanhos" id="tamanhos">
+                    <option value="P">P</option>
+                    <option value="M">M</option>
+                    <option value="G">G</option>
+                    <option value="GG">GG</option>
+                    </select>
+                    <br>
+                    <button type="submit" id="button">ADICIONAR</button>
+                </div>
+            </form>
+                
+            <!-- Camisa Barcelona -->
+            <form action="ControleProduto" method="post">
+                <input type="hidden" name="op" value="Adicionar">
+                <input type="hidden" name="txtdescricao" value="Barcelona">
+                <input type="hidden" name="txtpreco" value="169.90">
+                <input type="hidden" name="txttamanhos" value="P, M, G">
+                <input type="hidden" name="txtestoque" value="50">
+                <input type="hidden" name="txtmaterial" value="Poliéster">
+                <input type="hidden" name="txtano" value="2025">
+                <input type="hidden" name="txtcategoria" value="Masculina">
+                <input type="hidden" name="txtdescdetalhada" value="Camisa oficial do Barcelona 2024/2025, com tecnologia de alta performance e design moderno.">
+                <input type="hidden" name="txtnumero" value="Sem Numero">
+                <input type="hidden" name="txtnome" value="Sem Nome">
+
+                <div class="produto" id="camisaBarcelona">
+                    <img src="imagens/barcelona.png" alt="Barcelona">
+                    <h3>Barcelona</h3>
+                    <p>R$ 169,90</p>
+                    <label for="tamSantos">Tamanho:</label>
+                    <select name="tamanhos" id="tamanhos">
+                    <option value="P">P</option>
+                    <option value="M">M</option>
+                    <option value="G">G</option>
+                    <option value="GG">GG</option>
+                    </select>
+                    <br>
+                    <button type="submit" id="button">ADICIONAR</button>
+                </div>
+            </form>
+
+            <!-- Camisa Arsenal -->
+            <form action="ControleProduto" method="post">
+                <input type="hidden" name="op" value="Adicionar">
+                <input type="hidden" name="txtdescricao" value="Arsenal">
+                <input type="hidden" name="txtpreco" value="169.90">
+                <input type="hidden" name="txttamanhos" value="P, M, G">
+                <input type="hidden" name="txtestoque" value="50">
+                <input type="hidden" name="txtmaterial" value="Poliéster">
+                <input type="hidden" name="txtano" value="2025">
+                <input type="hidden" name="txtcategoria" value="Masculina">
+                <input type="hidden" name="txtdescdetalhada" value="A nova camisa do Arsenal 2025 une tecnologia avançada e estilo arrojado para quem vive o futebol dentro e fora de campo.">
+                <input type="hidden" name="txtnumero" value="Sem Numero">
+                <input type="hidden" name="txtnome" value="Sem Nome">
+
+                <div class="produto" id="camisaArsenal">
+                    <img src="imagens/arsenal.png" alt="Arsenal">
+                    <h3>Arsenal</h3>
+                    <p>R$ 169,90</p>
+                    <label for="tamanhos">Tamanho:</label>
+                    <select name="tamanhos" id="tamanhos">
+                    <option value="P">P</option>
+                    <option value="M">M</option>
+                    <option value="G">G</option>
+                    <option value="GG">GG</option>
+                    </select>
+                    <br>
+                    <button type="submit" id="button">ADICIONAR</button>
+                </div>
+            </form>
+            
+            <!-- Camisa PSG -->
+            <form action="ControleProduto" method="post">
+                <input type="hidden" name="op" value="Adicionar">
+                <input type="hidden" name="txtdescricao" value="PSG">
+                <input type="hidden" name="txtpreco" value="169.90">
+                <input type="hidden" name="txttamanhos" value="P, M, G">
+                <input type="hidden" name="txtestoque" value="50">
+                <input type="hidden" name="txtmaterial" value="Poliéster">
+                <input type="hidden" name="txtano" value="2025">
+                <input type="hidden" name="txtcategoria" value="Masculina">
+                <input type="hidden" name="txtdescdetalhada" value="A camisa do PSG para 2025 combina inovação de ponta com um design moderno, pensada para quem respira futebol em todos os momentos.">
+                <input type="hidden" name="txtnumero" value="Sem Numero">
+                <input type="hidden" name="txtnome" value="Sem Nome">
+
+                <div class="produto" id="camisaPSG">
+                    <img src="imagens/psg.png" alt="PSG">
+                    <h3>PSG</h3>
+                    <p>R$ 169,90</p>
+                    <label for="tamanhos">Tamanho:</label>
+                    <select name="tamanhos" id="tamanhos">
+                    <option value="P">P</option>
+                    <option value="M">M</option>
+                    <option value="G">G</option>
+                    <option value="GG">GG</option>
+                    </select>
+                    <br>
+                    <button type="submit" id="button">ADICIONAR</button>
+                </div>
+            </form>
+    </body>
+</html>
+
+
